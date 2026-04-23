@@ -6,9 +6,7 @@ InstitutoBackend/obj/
 InstitutoBackend/appsettings.Development.json
 
 # Pruebas y scripts locales del backend
-InstitutoBackend/test/.venv/
-InstitutoBackend/test/__pycache__/
-InstitutoBackend/test/.pytest_cache/
+InstitutoBackend/test/*
 InstitutoBackend/*.txt
 InstitutoBackend/generate_controller.sh
 
