@@ -1,0 +1,20 @@
+# =========================
+# BACKEND (.NET / C#)
+# =========================
+InstitutoBackend/bin/
+InstitutoBackend/obj/
+InstitutoBackend/appsettings.Development.json
+
+# Pruebas y scripts locales del backend
+InstitutoBackend/test/.venv/
+InstitutoBackend/test/__pycache__/
+InstitutoBackend/test/.pytest_cache/
+InstitutoBackend/*.txt
+InstitutoBackend/generate_controller.sh
+
+# =========================
+# FRONTEND (Angular/React/Vue)
+# =========================
+InstitutoFrontend/node_modules/
+InstitutoFrontend/dist/
+InstitutoFrontend/.angular/
